@@ -1,7 +1,7 @@
 {
   "name": "mamba-ats-jobs-feed",
   "displayName": "ATS Jobs Feed",
-  "version": "1.0.2",
+  "version": "1.0.4",
   "description": "MCP server for ATS Jobs Feed. Every open job for a list of companies from their own Greenhouse, Lever, Ashby, Workday, and 13 other ATS boards, one row per job with the company domain. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
@@ -36,7 +36,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-ats-jobs-feed@1.0.2"
+        "@mambalabsdev/mcp-ats-jobs-feed@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
