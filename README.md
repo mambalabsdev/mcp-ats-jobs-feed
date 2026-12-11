@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs [Company Careers Page Jobs, 17 ATS Boards](https://apify.com/mambalabs/ats-jobs-feed) actor on Apify. Give it company domains or job board URLs. It returns every open job on each company's own ATS board, one row per job with the company domain and the days the job has been open, plus a company row with open jobs per department.
 
+![Company Careers Page Jobs, 17 ATS Boards output sample](docs/screenshots/ats-jobs-feed.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
